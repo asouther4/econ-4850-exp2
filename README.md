@@ -46,7 +46,7 @@ them. This is part of `configs/dean-neligh-exp1.1-to-1.4-class.json`:
   "experiments": [
     {
       "id": "exp1.1",
-      "reps_per_treatment": 2,
+      "reps_per_treatment": 25,
       "instructions": ["In this part of the experiment there will always be either **49 or 51 red dots** ..."],
       "treatments": [
         {
@@ -64,7 +64,7 @@ them. This is part of `configs/dean-neligh-exp1.1-to-1.4-class.json`:
     ...
     {
       "id": "exp1.4",
-      "reps_per_treatment": 2,
+      "reps_per_treatment": 25,
       "instructions": [...],
       "treatments": [
         {
@@ -249,8 +249,8 @@ appendix 5.4. As in the paper, there is no practice question for this experiment
 
 Other differences from the paper:
 
-- **2 questions per DP instead of 50 or 75**, for testing: 18 questions in all plus 1
-  practice question. Raise `reps_per_treatment` in each experiment for the real run.
+- **25 questions per DP instead of 50 or 75**: 225 questions in all plus 1
+  practice question. Change `reps_per_treatment` in each experiment to adjust this.
 - **One student is paid** (see [Payment](#payment)), not every subject.
 - **Dollars, not probability points.** The paper paid experiments 1.1 and 1.2 in probability
   points so that utility is linear in them. Paying dollars directly assumes risk neutrality
@@ -302,7 +302,7 @@ There is no server code. The data file is built in the browser and downloaded at
 ## Before running it in class
 
 1. Choose the config file (`CONFIG_FILE` in `Task1/index.html`, or a `?config=` link).
-2. Set `reps_per_treatment` in each experiment of the config. The default has 2: 18
+2. Set `reps_per_treatment` in each experiment of the config. The class config has 25: 225
    questions (9 × `reps_per_treatment` in general) plus 1 practice question.
 3. Check the submission instructions on the end screen. Look for `SUBMISSION INSTRUCTIONS`
    in `Task1/index.html`; the deadline is currently December 5.

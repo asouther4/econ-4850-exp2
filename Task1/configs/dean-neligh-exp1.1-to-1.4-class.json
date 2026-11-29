@@ -1,5 +1,5 @@
 {
-  "_about": "Classroom version of Dean & Neligh (2023), experiments 1.1 to 1.4, run as Parts A-D of one session, in a random order for each student: 2 + 3 + 3 + 1 = 9 decision problems (DPs). Payoffs are dollars. Experiments 1.1 and 1.2 were paid in probability points in the paper; their payoffs here are $40 x points / 100 (the expected value of the points with a $40 prize), rounded to whole dollars, so the largest payoff is $40. Experiments 1.3 and 1.4 were paid $10 in cash in the paper, and pay $10 here. Only one student is paid: after the deadline one student is drawn at random, then one of their main questions, and they are paid what their chosen option paid in it. reps_per_treatment is 2 in every part, for testing; raise it for the real run. Add &experiment=exp1.1 (etc.) to the address to run only some parts. Settings whose names start with an underscore, like this one, are notes and are ignored.",
+  "_about": "Classroom version of Dean & Neligh (2023), experiments 1.1 to 1.4, run as Parts A-D of one session, in a random order for each student: 2 + 3 + 3 + 1 = 9 decision problems (DPs). Payoffs are dollars. Experiments 1.1 and 1.2 were paid in probability points in the paper; their payoffs here are $40 x points / 100 (the expected value of the points with a $40 prize), rounded to whole dollars, so the largest payoff is $40. Experiments 1.3 and 1.4 were paid $10 in cash in the paper, and pay $10 here. Only one student is paid: after the deadline one student is drawn at random, then one of their main questions, and they are paid what their chosen option paid in it. reps_per_treatment is 25 in every part: 225 questions in all. Add &experiment=exp1.1 (etc.) to the address to run only some parts. Settings whose names start with an underscore, like this one, are notes and are ignored.",
 
   "_about_randomize_part_order": "true: each student gets the four parts in a random order, and the sections within each part in a random order (each part's randomize_order). Parts are labelled A, B, C, D in the order the student meets them; the data file's experiment column says which experiment each row is from.",
   "randomize_part_order": true,
@@ -22,7 +22,7 @@
       "id": "exp1.1",
       "_about": "Experiment 1.1 (section III.B and table 1 of the paper), both DPs. Two equally likely states, 49 and 51 red dots. In the paper's probability points: DP1 = {a, b}: a pays 50 in both states, b pays b1 = 30 with 49 red dots and b2 = 52 with 51. DP2 = {a, b, c} adds c, which pays 100 with 49 red dots and 0 with 51. The paper ran four between-subject values of (b1, b2); this uses its treatment 4, (30, 52), which had the strongest aggregate monotonicity violation in table 2. In dollars ($40 x points / 100, rounded): a $20/$20, b $12/$21 (52 points is $20.80; $21 keeps b2 just above a), c $40/$0.",
       "n_treatments": 2,
-      "reps_per_treatment": 2,
+      "reps_per_treatment": 25,
       "randomize_order": true,
 
       "instructions": [
@@ -59,7 +59,7 @@
       "id": "exp1.2",
       "_about": "Experiment 1.2 (section III.C), with three of its four reward levels. Two equally likely states, 49 and 51 red dots; A pays R with 49 red dots and B pays R with 51, R = 5, 40 and 90 probability points in the paper, so $2, $16 and $36 here ($40 x points / 100). Treatment ids follow the paper's DP numbers for those rewards (DP3 = 5, DP4 = 40, DP6 = 90); DP5 (75) is dropped. Section III.C gives the rewards as 5, 40, 75, 90 (equation 2 and appendix A0 use 70 and 95); the top reward here is 90, as in section III.C.",
       "n_treatments": 3,
-      "reps_per_treatment": 2,
+      "reps_per_treatment": 25,
       "randomize_order": true,
 
       "instructions": [
@@ -104,7 +104,7 @@
       "id": "exp1.3",
       "_about": "Experiment 1.3 (section III.D), with three of its four priors. Two states, 47 and 53 red dots; A pays $10 with 47 red dots and B pays $10 with 53, as in the paper (which paid this experiment in cash). The prior probability of 47 red dots is 0.5, 0.6 and 0.85. Treatment ids follow the paper's DP numbers for those priors (DP7 = 0.5, DP8 = 0.6, DP10 = 0.85); DP9 (0.75) is dropped.",
       "n_treatments": 3,
-      "reps_per_treatment": 2,
+      "reps_per_treatment": 25,
       "randomize_order": true,
 
       "instructions": [
@@ -149,7 +149,7 @@
       "id": "exp1.4",
       "_about": "Experiment 1.4 (section III.E), the 8-state treatment only. 47-54 red dots, equally likely. A pays $10 with 50 or fewer red dots ('low', the paper's states {1, ..., N/2}) and B pays $10 with 51 or more ('high'), as in the paper, which paid $10 in cash. No practice question: the paper does not report one for this experiment.",
       "n_treatments": 1,
-      "reps_per_treatment": 2,
+      "reps_per_treatment": 25,
       "randomize_order": true,
 
       "instructions": [
